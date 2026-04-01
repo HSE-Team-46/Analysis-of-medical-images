@@ -1,0 +1,82 @@
+ Будут запущены эксперименты для features: [16, 32, 64]
+
+
+ Запуск эксперимента: exp1_features_16
+   Параметры модели: features=16, depth=3
+   Количество параметров: 482,449
+Epoch   1/20 | Train Loss: 0.7336 | Val Loss: 0.6863 | Val Dice: 0.0575 | Val IoU: 0.2661 | Time: 19.6s
+Epoch   2/20 | Train Loss: 0.6558 | Val Loss: 0.6336 | Val Dice: 0.0721 | Val IoU: 0.3863 | Time: 21.2s
+Epoch   3/20 | Train Loss: 0.6180 | Val Loss: 0.6143 | Val Dice: 0.0890 | Val IoU: 0.3223 | Time: 20.6s
+Epoch   4/20 | Train Loss: 0.5856 | Val Loss: 0.5769 | Val Dice: 0.1055 | Val IoU: 0.4113 | Time: 19.3s
+Epoch   5/20 | Train Loss: 0.5554 | Val Loss: 0.5488 | Val Dice: 0.1087 | Val IoU: 0.4514 | Time: 20.9s
+Epoch   6/20 | Train Loss: 0.5268 | Val Loss: 0.5217 | Val Dice: 0.1293 | Val IoU: 0.4976 | Time: 20.1s
+Epoch   7/20 | Train Loss: 0.4981 | Val Loss: 0.4998 | Val Dice: 0.1675 | Val IoU: 0.4125 | Time: 19.9s
+Epoch   8/20 | Train Loss: 0.4703 | Val Loss: 0.4639 | Val Dice: 0.1951 | Val IoU: 0.4992 | Time: 20.4s
+Epoch   9/20 | Train Loss: 0.4421 | Val Loss: 0.4474 | Val Dice: 0.2203 | Val IoU: 0.4755 | Time: 19.5s
+Epoch  10/20 | Train Loss: 0.4124 | Val Loss: 0.4123 | Val Dice: 0.2657 | Val IoU: 0.5105 | Time: 21.1s
+Epoch  11/20 | Train Loss: 0.3803 | Val Loss: 0.3811 | Val Dice: 0.3113 | Val IoU: 0.5389 | Time: 20.4s
+Epoch  12/20 | Train Loss: 0.3487 | Val Loss: 0.3768 | Val Dice: 0.3058 | Val IoU: 0.5115 | Time: 20.6s
+Epoch  13/20 | Train Loss: 0.3148 | Val Loss: 0.3283 | Val Dice: 0.3932 | Val IoU: 0.5639 | Time: 20.8s
+Epoch  14/20 | Train Loss: 0.2825 | Val Loss: 0.2996 | Val Dice: 0.4490 | Val IoU: 0.5795 | Time: 22.1s
+Epoch  15/20 | Train Loss: 0.2509 | Val Loss: 0.2827 | Val Dice: 0.4776 | Val IoU: 0.5793 | Time: 20.2s
+Epoch  16/20 | Train Loss: 0.2227 | Val Loss: 0.2653 | Val Dice: 0.5160 | Val IoU: 0.5695 | Time: 20.4s
+Epoch  17/20 | Train Loss: 0.1982 | Val Loss: 0.2529 | Val Dice: 0.5339 | Val IoU: 0.5804 | Time: 20.8s
+Epoch  18/20 | Train Loss: 0.1744 | Val Loss: 0.2474 | Val Dice: 0.5472 | Val IoU: 0.5673 | Time: 20.7s
+Epoch  19/20 | Train Loss: 0.1573 | Val Loss: 0.2242 | Val Dice: 0.5958 | Val IoU: 0.5793 | Time: 21.1s
+Epoch  20/20 | Train Loss: 0.1440 | Val Loss: 0.2133 | Val Dice: 0.6160 | Val IoU: 0.5946 | Time: 22.3s
+    Лучший Val Dice: 0.6160
+    Результаты сохранены в experiments_results/exp1_results.json
+
+ Запуск эксперимента: exp1_features_32
+   Параметры модели: features=32, depth=3
+   Количество параметров: 1,926,433
+Epoch   1/20 | Train Loss: 0.6816 | Val Loss: 0.6336 | Val Dice: 0.0587 | Val IoU: 0.2773 | Time: 28.5s
+Epoch   2/20 | Train Loss: 0.6027 | Val Loss: 0.5797 | Val Dice: 0.0932 | Val IoU: 0.4172 | Time: 28.3s
+Epoch   3/20 | Train Loss: 0.5539 | Val Loss: 0.5465 | Val Dice: 0.1320 | Val IoU: 0.3387 | Time: 32.5s
+Epoch   4/20 | Train Loss: 0.5119 | Val Loss: 0.4976 | Val Dice: 0.1538 | Val IoU: 0.4857 | Time: 29.7s
+Epoch   5/20 | Train Loss: 0.4704 | Val Loss: 0.4624 | Val Dice: 0.1995 | Val IoU: 0.4705 | Time: 32.9s
+Epoch   6/20 | Train Loss: 0.4281 | Val Loss: 0.4174 | Val Dice: 0.2539 | Val IoU: 0.5138 | Time: 31.9s
+Epoch   7/20 | Train Loss: 0.3852 | Val Loss: 0.3800 | Val Dice: 0.3156 | Val IoU: 0.5074 | Time: 30.8s
+Epoch   8/20 | Train Loss: 0.3389 | Val Loss: 0.3532 | Val Dice: 0.3706 | Val IoU: 0.4802 | Time: 30.7s
+Epoch   9/20 | Train Loss: 0.2951 | Val Loss: 0.3123 | Val Dice: 0.4281 | Val IoU: 0.5229 | Time: 31.7s
+Epoch  10/20 | Train Loss: 0.2481 | Val Loss: 0.2723 | Val Dice: 0.4997 | Val IoU: 0.5829 | Time: 30.6s
+Epoch  11/20 | Train Loss: 0.2157 | Val Loss: 0.2527 | Val Dice: 0.5344 | Val IoU: 0.5718 | Time: 30.5s
+Epoch  12/20 | Train Loss: 0.1840 | Val Loss: 0.2172 | Val Dice: 0.6049 | Val IoU: 0.6119 | Time: 30.4s
+Epoch  13/20 | Train Loss: 0.1614 | Val Loss: 0.2236 | Val Dice: 0.6023 | Val IoU: 0.5726 | Time: 33.3s
+Epoch  14/20 | Train Loss: 0.1448 | Val Loss: 0.2056 | Val Dice: 0.6316 | Val IoU: 0.6041 | Time: 31.9s
+Epoch  15/20 | Train Loss: 0.1282 | Val Loss: 0.1921 | Val Dice: 0.6583 | Val IoU: 0.6047 | Time: 33.2s
+Epoch  16/20 | Train Loss: 0.1197 | Val Loss: 0.1886 | Val Dice: 0.6645 | Val IoU: 0.6080 | Time: 33.3s
+Epoch  17/20 | Train Loss: 0.1081 | Val Loss: 0.1759 | Val Dice: 0.6916 | Val IoU: 0.6228 | Time: 32.9s
+Epoch  18/20 | Train Loss: 0.0971 | Val Loss: 0.1940 | Val Dice: 0.6569 | Val IoU: 0.5964 | Time: 32.0s
+Epoch  19/20 | Train Loss: 0.0905 | Val Loss: 0.1770 | Val Dice: 0.6925 | Val IoU: 0.6245 | Time: 32.0s
+Epoch  20/20 | Train Loss: 0.0845 | Val Loss: 0.1687 | Val Dice: 0.7036 | Val IoU: 0.6301 | Time: 29.5s
+    Лучший Val Dice: 0.7036
+    Результаты сохранены в experiments_results/exp1_results.json
+
+ Запуск эксперимента: exp1_features_64
+   Параметры модели: features=64, depth=3
+   Количество параметров: 7,699,009
+Epoch   1/20 | Train Loss: 0.6321 | Val Loss: 0.5805 | Val Dice: 0.0853 | Val IoU: 0.2822 | Time: 58.7s
+Epoch   2/20 | Train Loss: 0.5401 | Val Loss: 0.5269 | Val Dice: 0.1328 | Val IoU: 0.2614 | Time: 66.1s
+Epoch   3/20 | Train Loss: 0.4761 | Val Loss: 0.4604 | Val Dice: 0.1974 | Val IoU: 0.3758 | Time: 64.7s
+Epoch   4/20 | Train Loss: 0.4188 | Val Loss: 0.4020 | Val Dice: 0.2620 | Val IoU: 0.4674 | Time: 62.4s
+Epoch   5/20 | Train Loss: 0.3561 | Val Loss: 0.4188 | Val Dice: 0.3048 | Val IoU: 0.2939 | Time: 62.8s
+Epoch   6/20 | Train Loss: 0.2967 | Val Loss: 0.2927 | Val Dice: 0.4618 | Val IoU: 0.5389 | Time: 63.5s
+Epoch   7/20 | Train Loss: 0.2506 | Val Loss: 0.2564 | Val Dice: 0.5380 | Val IoU: 0.5434 | Time: 62.9s
+Epoch   8/20 | Train Loss: 0.2138 | Val Loss: 0.2814 | Val Dice: 0.5108 | Val IoU: 0.4493 | Time: 60.8s
+Epoch   9/20 | Train Loss: 0.1846 | Val Loss: 0.2103 | Val Dice: 0.6275 | Val IoU: 0.5839 | Time: 61.6s
+Epoch  10/20 | Train Loss: 0.1663 | Val Loss: 0.2045 | Val Dice: 0.6349 | Val IoU: 0.5864 | Time: 61.1s
+Epoch  11/20 | Train Loss: 0.1486 | Val Loss: 0.2014 | Val Dice: 0.6430 | Val IoU: 0.5816 | Time: 63.5s
+Epoch  12/20 | Train Loss: 0.1404 | Val Loss: 0.1733 | Val Dice: 0.6937 | Val IoU: 0.6271 | Time: 67.3s
+Epoch  13/20 | Train Loss: 0.1301 | Val Loss: 0.1704 | Val Dice: 0.6998 | Val IoU: 0.6249 | Time: 68.8s
+Epoch  14/20 | Train Loss: 0.1243 | Val Loss: 0.1666 | Val Dice: 0.7086 | Val IoU: 0.6337 | Time: 61.2s
+Epoch  15/20 | Train Loss: 0.1180 | Val Loss: 0.1857 | Val Dice: 0.6739 | Val IoU: 0.5959 | Time: 65.2s
+Epoch  16/20 | Train Loss: 0.1120 | Val Loss: 0.1578 | Val Dice: 0.7241 | Val IoU: 0.6423 | Time: 57.2s
+Epoch  17/20 | Train Loss: 0.1004 | Val Loss: 0.1708 | Val Dice: 0.7003 | Val IoU: 0.6240 | Time: 63.9s
+Epoch  18/20 | Train Loss: 0.1040 | Val Loss: 0.1744 | Val Dice: 0.6952 | Val IoU: 0.6180 | Time: 63.1s
+Epoch  19/20 | Train Loss: 0.0943 | Val Loss: 0.1720 | Val Dice: 0.6978 | Val IoU: 0.6193 | Time: 63.6s
+Epoch  20/20 | Train Loss: 0.0865 | Val Loss: 0.1522 | Val Dice: 0.7362 | Val IoU: 0.6535 | Time: 67.2s
+    Лучший Val Dice: 0.7362
+    Результаты сохранены в experiments_results/exp1_results.json
+
+ Эксперимент 1 завершен. Результаты сохранены в experiments_results
